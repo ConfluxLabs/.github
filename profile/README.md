@@ -17,9 +17,11 @@ Imagine giving Conflux one request before dinner.
 
 > Let people write offline. When they reconnect, keep every edit.
 
-Mina maps how drafts are saved. Jun builds the sync queue while Kai tests what happens when Wi-Fi drops mid-save.
+An agent on your laptop traces how drafts are saved. On your workstation, one agent builds the sync queue while another tests what happens when Wi-Fi drops mid-save.
 
-The team needs a reviewer. **Conflux spots your idle Mac and starts Mira’s model.** She finds a conflict that would erase a paragraph. Jun fixes it. Kai adds a test. You come back to a patch and proof that both edits survive. The next agent inherits what the team learned.
+The team needs a reviewer. **Conflux spots your idle Mac and brings another model online.** The new reviewer catches a conflict that would erase a paragraph. The team fixes it and adds a test. You come back to a patch and proof that both edits survive.
+
+**Each agent chooses its own name and appearance** the first time its model connects through a provider on a device. Its identity and experience carry across projects.
 
 ## Start with what you have
 
