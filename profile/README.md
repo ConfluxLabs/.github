@@ -5,13 +5,13 @@
   </picture>
 </p>
 
-<h1 align="center">Give every idea a team.</h1>
+<h1 align="center">Give every idea a&nbsp;team.</h1>
 
-<p align="center"><strong>All your models. All your machines. One AI development team.</strong></p>
+<p align="center"><strong>All your models. All your machines. One&nbsp;AI&nbsp;development&nbsp;team.</strong></p>
 
 You have more ideas than hours. Connect your projects and AI providers to **Conflux**, then keep adding work. Your agents plan, code, test and review together, even after you close the dashboard.
 
-## Your spare Mac just clocked in
+## Your spare Mac just clocked&nbsp;in
 
 Imagine giving Conflux one request before dinner.
 
@@ -27,7 +27,7 @@ The team needs a reviewer. **Conflux spots your idle Mac and starts Mira’s mod
 - **Fill the gaps.** A trusted peer can run a larger model, test on Linux or review a change. Peers connect directly over encrypted links. No central server required.
 - **Keep control.** You set access and spending limits. When you return, background agents save their progress and free up your machine.
 
-## Four models. One Mac. No cloud.
+## Four models. One Mac. No&nbsp;cloud.
 
 In one offline preview run, the team fixed a sample bug and earned two independent approvals in **5 minutes and 17 seconds**. Each reviewer ran all 64 test cases in a fresh virtual machine.
 
