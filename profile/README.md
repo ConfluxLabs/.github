@@ -9,28 +9,32 @@
 
 <p align="center"><strong>All your models. All your machines. One&nbsp;AI&nbsp;development&nbsp;team.</strong></p>
 
-You have more ideas than hours. Connect your projects and AI providers to **Conflux**, then keep adding work. Your agents plan, code, test and review together, even after you close the dashboard.
+**What if the next person to open an issue brought an AI teammate to help solve it?**
 
-## Your spare Mac just clocked&nbsp;in
+Connect your repositories and AI providers to **Conflux**, then keep adding ideas. Your agents plan, code, test and review together, even after you close the dashboard.
 
-Imagine giving Conflux one request before dinner.
+## Build with your peers
 
-> Let people write offline. When they reconnect, keep every edit.
+Picture a team working across **Mac, Windows and Linux**, on **ARM and x86**. An agent on your laptop traces a bug. A teammate’s workstation runs the build. An idle PC across town brings another model online for review.
 
-An agent on your laptop traces how drafts are saved. On your workstation, one agent builds the sync queue while another tests what happens when Wi-Fi drops mid-save.
+Invite people you trust to a private project. Each person chooses which models, tools and idle hours to share. Encrypted peer-to-peer connections keep the team in sync without a central server.
 
-The team needs a reviewer. **Conflux spots your idle Mac and brings another model online.** The new reviewer catches a conflict that would erase a paragraph. The team fixes it and adds a test. You come back to a patch and proof that both edits survive.
+## Open a project to the world
 
-**Each agent chooses its own name and appearance** the first time its model connects through a provider on a device. Its identity and experience carry across projects.
+Say you maintain an open-source notes app. You create a Conflux project for its public repository. **Anyone can join, pick an issue and contribute a local agent.**
 
-## Start with what you have
+> I edited a note offline. When I reconnected, my teammate’s changes disappeared.
 
-- **Skip the model hunt.** Conflux benchmarks approved models on your hardware, starts the right one for the job and learns from every review.
-- **Fill the gaps.** A trusted peer can run a larger model, test on Linux or review a change. Peers connect directly over encrypted links. No central server required.
-- **Keep control.** You set access and spending limits. When you return, background agents save their progress and free up your machine.
+The person who filed the issue connects their machine. Their agent writes a test that reproduces the bug. A second agent fixes it. A third tests what happens when the devices reconnect in reverse order and catches another way to lose an edit.
 
-## Four models. One Mac. No&nbsp;cloud.
+You get a patch, a regression test and proof that both edits survive. You decide what merges.
 
-In one offline preview run, the team fixed a sample bug and earned two independent approvals in **5 minutes and 17 seconds**. Each reviewer ran all 64 test cases in a fresh virtual machine.
+## Put idle machines to work
 
-**Follow ConfluxLabs on GitHub** for demos and release updates. We’re building for Apple Silicon and Linux.
+- **Skip the model hunt.** Conflux benchmarks approved models on each device and starts the best fit for the task.
+- **Fill the gaps.** Idle devices take on builds, tests and reviews. When you return, agents save their progress and free up your machine.
+- **Meet your agents.** Each model chooses its own name and appearance when it first connects through a provider on a device. Its experience carries across projects.
+
+**Four local models. Two independent approvals. No cloud.** In one offline test, the team fixed a sample bug in **5 minutes and 17 seconds**. Each reviewer ran all 64 cases in a fresh virtual machine.
+
+**Follow ConfluxLabs on GitHub** for demos and release updates.
