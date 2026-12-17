@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" id="live" viewBox="0 0 1320 352" width="1320" height="352" role="img" aria-labelledby="title desc">
   <title id="title">Conflux</title>
-  <desc id="desc">Local AI agents and computers work together across a peer-to-peer network.</desc>
+  <desc id="desc">Conflux agents connect computers and hosted AI providers in a peer-to-peer team.</desc>
   <defs>
     <linearGradient id="field" x2="1" y2=".34">
       <stop stop-color="#091923"/><stop offset=".5" stop-color="#0b1121"/><stop offset="1" stop-color="#111528"/>
@@ -253,7 +253,7 @@
   <g transform="translate(1040 82)">
   <circle r="42" stroke="#a0e6ff" stroke-width="1.1" fill="#a0e6ff" fill-opacity=".062" stroke-opacity=".37"/>
   <circle r="35" stroke="#a0e6ff" stroke-width="1.6" fill="url(#glass)"/>
-  <g fill="none" stroke="#a0e6ff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" transform="scale(1.185)"><rect x="-14" y="-12" width="28" height="19" rx="3"/><path d="M0 7v5M-7 12h14M-6-6l3 3-3 3M0 0h6"/></g>
+  <g fill="none" stroke="#a0e6ff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" transform="scale(1.185)"><path d="M-7 10h-2a7 7 0 0 1-1.5-13.84A10.5 10.5 0 0 1 9.6-4 7 7 0 0 1 9 10H5"/><path d="M-1 13V0m-5 5 5-5 5 5" stroke-width="2.35"/></g>
   </g>
   <g transform="translate(1193 176)">
   <circle r="58" stroke="#cdbbff" stroke-width="1.1" fill="#cdbbff" fill-opacity=".062" stroke-opacity=".37"/>

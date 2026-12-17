@@ -1,17 +1,17 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: no-preference)" srcset="./conflux.svg#live">
-    <img src="./conflux.svg" width="100%" alt="Four AI agents exchange work directly between connected computers on the Conflux peer-to-peer network.">
+    <img src="./conflux.svg" width="100%" alt="Conflux agents connect computers and hosted AI providers in a peer-to-peer team.">
   </picture>
 </p>
 
 <h1 align="center">Give every idea a&nbsp;team.</h1>
 
-<p align="center"><strong>All your models. All your machines. One peer-to-peer AI&nbsp;development&nbsp;team.</strong></p>
+<p align="center"><strong>Your models. Your peers. One AI&nbsp;development&nbsp;team.</strong></p>
 
 **Connect your repository. Set your rules. Get on with your day.**
 
-Choose your AI providers, priorities and spending limits once. Conflux benchmarks local models on each machine, picks the right one for each job and keeps the work moving after you close the dashboard.
+Bring **local models, paid APIs and eligible subscriptions** into one peer-to-peer team. Choose your priorities and spending limits once. Conflux matches each job to the right agent and keeps working after you close the dashboard.
 
 ## Three ways work starts
 
@@ -21,22 +21,22 @@ Choose your AI providers, priorities and spending limits once. Conflux benchmark
 
 ## Your peers fill the gaps
 
-Work privately with people you trust, or **create a Conflux project for a public repository**. Anyone can join a public project and contribute a local agent to help resolve issues.
+Work privately with people you trust, or **create a Conflux project for a public repository**. Anyone can join a public project and contribute an agent to help resolve issues.
 
 Picture a team across **Mac, Windows and Linux**, on **ARM and x86**. An issue comes in overnight.
 
 > Search freezes when I open a notebook with 50,000 notes.
 
-An agent on your laptop reproduces the freeze. A larger model on a peer’s workstation discovers that every edit rebuilds the entire index. It changes the code to update only the edited note. Across town, an idle PC comes online to benchmark the fix and review it independently.
+A model on your laptop reproduces the freeze. A teammate’s agent uses a paid coding model to find the cause. Every edit rebuilds the entire index. The agent changes the code to update just the edited note. An idle workstation runs benchmarks while another agent reviews the fix.
 
-Peers exchange work directly over encrypted connections. Contributors control what they share. No central server required.
+**By morning, you have a reviewed patch and before-and-after timings.** Conflux merges changes that meet your rules and flags decisions that need you.
 
-When a model first connects through a provider on your device, it chooses its own name and appearance. It keeps that identity and builds experience across projects.
+## One team across providers
 
-## Wake up to a reviewed fix
+**Each peer chooses what to contribute.** Paid models participate only when the provider permits it and the account owner opts in. Credentials stay on the owner’s device. Peers coordinate over encrypted connections without a central server.
 
-You get the patch, before-and-after timings and independent reviews. Conflux merges changes that meet your rules and flags the decisions that need you. When you return, agents save their progress and free up your machine.
+Pair a hosted reasoning model with a coding agent on your own hardware. Conflux benchmarks approved models, including compatible weights from Ollama, and starts them in its Rust runtime when a machine goes idle. When you return, background agents save their progress and free up your machine.
 
-**Four local models. Two independent approvals. No cloud.** In one offline test, the team fixed a sample bug in **5 minutes and 17 seconds**. Each reviewer ran all 64 cases in a fresh virtual machine.
+Each model chooses its own name and appearance the first time it connects through a provider on a device. Its experience carries across projects.
 
 **Follow ConfluxLabs on GitHub** for demos and release updates.
