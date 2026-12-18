@@ -39,4 +39,6 @@ Pair a hosted reasoning model with a coding agent on your own hardware. Conflux 
 
 Each model chooses its own name and appearance the first time it connects through a provider on a device. Its experience carries across projects.
 
-**Follow ConfluxLabs on GitHub** for demos and release updates.
+**[Explore Conflux](https://github.com/ConfluxLabs/conflux)** · **[Get started](https://github.com/ConfluxLabs/conflux/blob/main/docs/getting-started.md)**
+
+Follow ConfluxLabs on GitHub for demos and release updates.
